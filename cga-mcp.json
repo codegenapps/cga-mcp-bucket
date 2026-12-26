@@ -1,12 +1,12 @@
 {
-    "version": "1.31.0",
+    "version": "1.32.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/codegenapps/cga-mcp-releases/releases/download/v1.31.0/cga-mcp_1.31.0_windows_amd64.zip",
+            "url": "https://github.com/codegenapps/cga-mcp-releases/releases/download/v1.32.0/cga-mcp_1.32.0_windows_amd64.zip",
             "bin": [
                 "cga-mcp.exe"
             ],
-            "hash": "6f15371e47439613cb51fecd542d640312d53dc45b5e23263a83f8f812397605"
+            "hash": "42f8ab2a5da7e8210136281881b036c715151ac869cdd5ee4cad47fcd4f8a9ad"
         }
     },
     "homepage": "https://github.com/codegenapps/cga-mcp",
